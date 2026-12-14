@@ -1,7 +1,7 @@
 source:
   github:
     repository: amacneil/dbmate
-    version: "2.38.2"
+    version: "2.39.0"
     release_slug: "v{version}/{name}-{target}"
     targets:
       - macos-arm64
