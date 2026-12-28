@@ -1,7 +1,7 @@
 source:
   github:
     repository: xo/usql
-    version: "0.21.6"
+    version: "0.22.2"
     release_slug: "v{version}/{name}-{version}-{target}.tar.bz2"
     targets:
       - darwin-arm64
